@@ -16,5 +16,5 @@
 	- for agile development 
 - [ ] ERD
 	
- ![](Pasted%20image%2020231108213945.png)
+ ![](https://github.com/3ein39/BookEra/blob/main/Pasted%20image%2020231108213945.png)
 # Resources
