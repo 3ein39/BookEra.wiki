@@ -1,22 +1,31 @@
 ### Diagrams:
 
 1. **Entity-Relationship Diagram (ERD):**
-- to be added
    - Brief description of the ERD and its significance in the project.
    - ![Link to ERD Diagram]()
 
 2. **Class Diagram:**
 - to be added
    - Explanation of the classes, attributes, and methods depicted in the class diagram.
-   - ![Link to Class Diagram]()
+   - ![Link to Class Diagram](https://res.cloudinary.com/ein39/image/upload/v1702816487/bookstore/docs/hvofhxavkmav9jznxaar.png)
 
-3. **Sequence Diagrams:**
+3. **Work Breakdown Structure (WBS):**
+   - ![Link to WBS Diagram](https://res.cloudinary.com/ein39/image/upload/v1702816476/bookstore/docs/uo00pfsnltcimta4uxrj.png)
+   - Overview of the project structure and milestones.
+
+4. **Sequence Diagrams:**
    - Detailed insights into the system's interactions through sequence diagrams.
-   1. Delete Review
+   1. Buy Book
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702820398/bookstore/docs/sequence%20diagrams/fidc58vgnqanpa7hbl57.png)
+   2. Delete Review
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/qq1swg8crkjqgswjr8r7.png)
+   3. Create Book
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/gcwut6gqfkujlziyogsu.png)
+   4. Create Review
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/qdfzkpdsz07mfabpm3qh.png)
+   5. Delete Book
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/akuyyitw76o6p9f51sgz.png)
 
-   - [Link to Sequence Diagrams]()
    
 
-4. **Work Breakdown Structure (WBS):**
-   - [Link to WBS Diagram](./docs/BookEra%20WBS.png)
-   - Overview of the project structure and milestones.
+
