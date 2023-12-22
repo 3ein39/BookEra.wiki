@@ -2,12 +2,12 @@
 
 1. **Entity-Relationship Diagram (ERD):**
    - Brief description of the ERD and its significance in the project.
-   - ![Link to ERD Diagram]()
+   - ![Link to ERD Diagram](https://res.cloudinary.com/ein39/image/upload/v1702816487/bookstore/docs/hvofhxavkmav9jznxaar.png)
 
 2. **Class Diagram:**
 - to be added
    - Explanation of the classes, attributes, and methods depicted in the class diagram.
-   - ![Link to Class Diagram](https://res.cloudinary.com/ein39/image/upload/v1702816487/bookstore/docs/hvofhxavkmav9jznxaar.png)
+   - ![Link to Class Diagram](https://res.cloudinary.com/ein39/image/upload/v1703272575/bookstore/docs/qx9o44k2sxefqryazzvw.jpg)
 
 3. **Work Breakdown Structure (WBS):**
    - ![Link to WBS Diagram](https://res.cloudinary.com/ein39/image/upload/v1702816476/bookstore/docs/uo00pfsnltcimta4uxrj.png)
