@@ -24,7 +24,20 @@
    4. Create Review
        - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/qdfzkpdsz07mfabpm3qh.png)
    5. Delete Book
-       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/akuyyitw76o6p9f51sgz.png)
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816432/bookstore/docs/sequence%20diagrams/akuyyitw76o6p9f51sgz.png)   
+   6. Login User
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816430/bookstore/docs/sequence%20diagrams/aibistlwece5d7bskkkz.png)
+   7. Delete User
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816430/bookstore/docs/sequence%20diagrams/zgpdrljllgettaudqjen.png)
+   8. Signup User
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816428/bookstore/docs/sequence%20diagrams/wlp95aohtl3pr3p9khso.png)
+   9. Update Book
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816427/bookstore/docs/sequence%20diagrams/d0xxxeqlzmkgxztju0g2.png)
+   10. Search By Title
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816428/bookstore/docs/sequence%20diagrams/h9lq5r1phazbip82pyoa.png)
+   11. Update User
+       - ![Link to Sequence Diagrams](https://res.cloudinary.com/ein39/image/upload/v1702816427/bookstore/docs/sequence%20diagrams/rbvongjtgbsysxpvabei.png)
+
 
    
 
